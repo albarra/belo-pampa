@@ -14,7 +14,7 @@ El incidente pasa con la Pampa de hoy, sin nada de lo que proponemos: una clave 
 
 Frenar:
 
-1. El CTO toma el incidente cuando lo ve en el grupo de chat y decide la pausa.
+1. El CTO toma el incidente cuando le avisan desde el grupo de chat y decide la pausa.
 2. Crypto pausa todos los retiros on-chain en el monolito, no solo los de ETH. Hasta saber por dónde salió la plata, no sabemos qué más está expuesto.
 3. Se mueve a la cold lo que queda en la hot de ETH. Firman juntos los dos ingenieros con acceso al KMS, con el CTO presente, y todo queda registrado en el KMS. El CFO confirma la dirección de la cold antes de firmar, y por eso está en la primera hora. El ingeniero de Infra que cubre seguridad revisa el registro.
 4. Recién después se le corta a la app el acceso a la clave de la hot de ETH en el KMS y se rota la clave.
@@ -33,7 +33,7 @@ Avisar. El CTO le avisa al CEO y al CFO.
 |---|---|
 | Técnico | Causa probable y qué otras hot wallets están en riesgo. Clave nueva antes de reabrir. Reapertura por etapas, con revisión manual de direcciones nuevas y montos altos |
 | Usuarios | Soporte avisa que los retiros están pausados por seguridad, sin especular. Si hubo cuentas tomadas, se las contacta y se bloquean sus sesiones. Update cada 2 hs, aunque no haya novedades |
-| Regulador | Lo encaran Compliance y legales. El reporte de operación sospechosa sale dentro de las 24 hs, armado desde la chain, la base y los logs |
+| Regulador | Lo encaran el área de Compliance y legales. El reporte de operación sospechosa sale dentro de las 24 hs, armado desde la chain, la base y los logs |
 | Board | El CTO manda un primer aviso en las primeras horas y un informe a las 24 hs: qué pasó, cuánto salió, qué está contenido, qué falta y qué tiene que decidir el board. En el medio, update cada 2 hs al CEO, al CFO y al board, aunque sea para decir que no hay novedades. Qué se hace con la pérdida lo decide el board; nuestra propuesta es que Pampa la asuma |
 
 ### Postmortem

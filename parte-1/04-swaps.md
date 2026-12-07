@@ -10,7 +10,7 @@ Usa los mismos resguardos del [ledger](01-modelo-de-ledger.md): idempotency key,
 
 ### Cotización
 
-Sale de los dos exchanges y se refresca cada un intervalo configurable por activo, no en cada pedido del usuario. Para nosotros, tiempo real es eso: la cotización nunca tiene más antigüedad que el intervalo.
+Sale de los dos exchanges y se refresca en un intervalo configurable por activo, no en cada pedido del usuario. Para nosotros, tiempo real es eso: la cotización nunca tiene más antigüedad que el intervalo.
 
 Si el refresh falla, queda la última cotización y se dispara un incidente al canal oficial y a la guardia por capas. Si la cotización pasa una edad máxima configurable, no se ofrece el swap de ese par. El OTC no entra al precio que ve el usuario; lo usamos solo para cubrir.
 

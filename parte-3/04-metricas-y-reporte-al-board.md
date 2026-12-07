@@ -1,6 +1,6 @@
 # Métricas y reporte al board
 
-Siglas: DORA (DevOps Research and Assessment, las cuatro métricas de entrega de software), Apdex (Application Performance Index, índice de satisfacción con el tiempo de respuesta), eNPS (employee Net Promoter Score, índice de recomendación de los empleados), SOC 2 (estándar de auditoría de controles de seguridad), AML (prevención de lavado de activos), ARS (pesos argentinos), SEV1 (incidente de severidad máxima).
+Siglas: DORA (DevOps Research and Assessment, las cuatro métricas de entrega de software), Apdex (Application Performance Index, índice de satisfacción con el tiempo de respuesta), eNPS (employee Net Promoter Score, índice de recomendación de los empleados), SOC 2 (estándar de auditoría de controles de seguridad), AML (prevención de lavado de activos), ARS (pesos argentinos), SEV1 (incidente de severidad máxima), Q (trimestre).
 
 Miramos la ingeniería en cuatro bloques de métricas más las iniciativas clave del roadmap, siempre por equipo y nunca por persona. Al board le llega una página por mes, con cada bloque traducido a una pregunta de negocio.
 
@@ -70,7 +70,7 @@ El board no es técnico, así que cada bloque responde una pregunta y el vocabul
 | Talent | ¿Tenemos el equipo para crecer? |
 | Iniciativas | ¿Llegamos al volumen x3, a Colombia y Chile y a la auditoría? |
 
-Contamos con números en plata y en usuarios: "340 usuarios cobraron un retiro dos veces" se entiende solo, y DORA, Apdex y lead time van al anexo. Los riesgos van como impacto, con qué hacemos y quién es el dueño. Por ejemplo: "Si alguien se lleva la clave de la hot, hoy puede salir el 85% de los fondos crypto. En Q2 la bajamos a un día de retiros, y el dueño es Digital Assets". Ningún color va sin su porqué: un amarillo sin explicación genera más preguntas que un rojo bien contado.
+Hablamos en números de plata y de usuarios: "340 usuarios cobraron un retiro dos veces" se entiende solo, y DORA, Apdex y lead time van al anexo. Los riesgos van como impacto, con qué hacemos y quién es el dueño. Por ejemplo: "Si alguien se lleva la clave de la hot, hoy puede salir el 85% de los fondos crypto. En Q2 la bajamos a un día de retiros, y el dueño es Digital Assets". Ningún color va sin su porqué: un amarillo sin explicación genera más preguntas que un rojo bien contado.
 
 Un incidente SEV1 no espera al reporte mensual: va por su propio carril, como contamos en el [incidente](../parte-2/04-incidente-sev1.md).
 

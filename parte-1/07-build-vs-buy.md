@@ -1,6 +1,6 @@
 # Build vs buy
 
-Siglas: KYC (conocer a tu cliente), AML (prevención de lavado de activos), PEP (personas expuestas políticamente), POD (célula de trabajo adentro de un Squad).
+Siglas: KYC (conocer a tu cliente), AML (prevención de lavado de activos), PEP (personas expuestas políticamente), Squad (equipo por dominio), POD (célula de trabajo adentro de un Squad).
 
 Construimos lo que es core de dinero o regulatorio y podemos sostener con gente propia. Compramos lo que pide un know-how que no tenemos y donde equivocarse cuesta muchísimo.
 

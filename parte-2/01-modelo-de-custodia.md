@@ -12,7 +12,7 @@ Hoy hay una sola clave por hot wallet, en un KMS cloud con acceso de dos ingenie
 
 ### Distribución
 
-La hot baja a lo que se retira en un día, más un margen. En paralelo armamos una warm, con otra clave, otro acceso y otro firmante. Hasta que la warm exista, el excedente no sale de la hot, así que el 85% no baja de golpe. Tampoco va a la cold mientras la mueva una sola persona. Un reparto como 10/20/70 es aspiracional; si choca con un día de retiros más un margen, manda esta regla.
+La hot baja a lo que se retira en un día, más un margen. En paralelo armamos una warm, con otra clave, otro acceso y otro firmante. Hasta que la warm exista, el excedente no sale de la hot, así que el 85% no baja de golpe. Tampoco va a la cold mientras la mueva una sola persona. Un reparto de 10% en hot, 20% en warm y 70% en cold es aspiracional; si choca con un día de retiros más un margen, manda esta regla.
 
 ### Tecnología
 

@@ -33,7 +33,7 @@ stateDiagram-v2
 | Detectado | La transacción está en el mempool. No hay asiento. Si sale del mempool sin confirmarse, termina ahí |
 | Confirmando | Primera confirmación. Va un asiento a una cuenta de depósitos en tránsito, que el usuario ve y no puede usar. Corre AML sobre la dirección de origen; si AML no responde, el depósito se queda acá |
 | Acreditado | Tiene las confirmaciones de su chain y AML no levantó nada. Va un asiento nuevo de tránsito a disponible |
-| Retenido | AML levantó una alerta y Compliance pide la retención. Queda registrado quién la pidió y quién la libera. Al liberarla pasa a acreditado, con un asiento nuevo |
+| Retenido | AML levantó una alerta y el área de Compliance pide la retención. Queda registrado quién la pidió y quién la libera. Al liberarla pasa a acreditado, con un asiento nuevo |
 | Revertido | Un reorg sacó la transacción antes de acreditarla. Va un asiento inverso al de tránsito. El usuario nunca tuvo esa plata disponible |
 
 Los estados los mueve lo que vemos en la chain, reflejado en el ledger.

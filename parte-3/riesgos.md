@@ -1,6 +1,6 @@
 # Riesgos de la parte 3
 
-Siglas: VP (vicepresidente de Ingeniería), eNPS (employee Net Promoter Score, índice de recomendación de los empleados).
+Siglas: VP (vicepresidente de Ingeniería), eNPS (employee Net Promoter Score, índice de recomendación de los empleados), Q (trimestre).
 
 | Riesgo | Cómo lo contenemos | Dónde |
 |---|---|---|

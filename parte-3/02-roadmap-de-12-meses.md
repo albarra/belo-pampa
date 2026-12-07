@@ -1,6 +1,6 @@
 # Roadmap técnico de 12 meses
 
-Siglas: AML (prevención de lavado de activos), MPC (computación multiparte), ARS (pesos argentinos), CTO (director de tecnología), VP (vicepresidente de Ingeniería), SEV1 (incidente de severidad máxima), POD (célula de trabajo adentro de un Squad), SOC 2 (estándar de auditoría de controles de seguridad), KYC (conocer a tu cliente), P2P (transferencia entre usuarios), PSP (proveedor de servicios de pago).
+Siglas: AML (prevención de lavado de activos), MPC (computación multiparte), ARS (pesos argentinos), CTO (director de tecnología), VP (vicepresidente de Ingeniería), SEV1 (incidente de severidad máxima), Squad (equipo por dominio), POD (célula de trabajo adentro de un Squad), SOC 2 (estándar de auditoría de controles de seguridad), KYC (conocer a tu cliente), P2P (transferencia entre usuarios), PSP (proveedor de servicios de pago), Q (trimestre).
 
 Q1 contiene y pone la base, Q2 lleva el ledger en paralelo y AML antes de aprobar, Q3 corta, y Q4 audita, lanza Colombia y Chile y llega al volumen x3. El orden es fijo; si algo tarda, se corren los Q.
 

@@ -22,7 +22,7 @@ Ante una diferencia, el worker no asienta: la abre en una cola de revisión. Cua
 
 Durante la migración se concilia el monolito contra el ledger, movimiento por movimiento, por idempotency key. Que coincidan es la condición para el corte.
 
-El 0,4% en ARS aparece al conciliar la cuenta de activos de migración contra bancos y PSPs. Es una puerta aparte del corte: la investiga Core, con fecha en el [roadmap](../parte-3/02-roadmap-de-12-meses.md#q1-meses-1-a-3-contener-y-poner-la-base).
+El 0,4% en ARS aparece al conciliar el asiento de apertura contra bancos y PSPs. Es una puerta aparte del corte: la investiga Core, con fecha en el [roadmap](../parte-3/02-roadmap-de-12-meses.md#q1-meses-1-a-3-contener-y-poner-la-base).
 
 El worker corre en paralelo con las planillas hasta que den lo mismo. Ahí las apagamos.
 

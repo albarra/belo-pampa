@@ -1,6 +1,6 @@
 # Fraude y AML
 
-Siglas: AML (prevención de lavado de activos), KYC (conocer a tu cliente), P2P (transferencia entre usuarios), PEP (personas expuestas políticamente), SQL (lenguaje de consultas de la base de datos), POD (célula de trabajo adentro de un Squad).
+Siglas: AML (prevención de lavado de activos), KYC (conocer a tu cliente), P2P (transferencia entre usuarios), PEP (personas expuestas políticamente), SQL (lenguaje de consultas de la base de datos), Squad (equipo por dominio), POD (célula de trabajo adentro de un Squad).
 
 Lo que no se puede deshacer se chequea antes del `aprobado`. Lo que entra se mira después, casi en tiempo real, y se retiene si salta algo. AML sale del monolito a un microservicio que lee el ledger y reemplaza al batch diario.
 
@@ -36,7 +36,7 @@ No ponemos todo en pre: castiga al usuario legítimo y la detección de patrones
 
 El microservicio se alimenta de los asientos del ledger, la actividad del usuario, la chain y la red. Genera alertas casi en tiempo real y arma el borrador de los reportes: el de operaciones sospechosas en 24 hs y los que pida el regulador de Argentina, Brasil y México.
 
-La fuente es el ledger append-only, no una copia. El servicio solo lee: no escribe ni puede pasar un retiro a `aprobado`. Si hay que retener plata, la retención la pide Compliance y queda como asiento con quién la pidió. Así cada alerta y cada reporte tienen la trazabilidad que pide el regulador: quién inició, quién aprobó y la historia completa (ver [Modelo de ledger](../parte-1/01-modelo-de-ledger.md)).
+La fuente es el ledger append-only, no una copia. El servicio solo lee: no escribe ni puede pasar un retiro a `aprobado`. Si hay que retener plata, la retención la pide el área de Compliance y queda como asiento con quién la pidió. Así cada alerta y cada reporte tienen la trazabilidad que pide el regulador: quién inició, quién aprobó y la historia completa (ver [Modelo de ledger](../parte-1/01-modelo-de-ledger.md)).
 
 El pre de AML (sanciones, PEP y riesgo de la dirección de destino) vive en el microservicio; si no responde, no hay `aprobado`. Límites y fraude (dispositivo, monto, dirección nueva) se quedan en el monolito. AML sale por temas legales y regulatorios: junta lo que se audita, con sus propias credenciales y registro de accesos, aislado si el monolito queda comprometido (ver [Diagramas](../parte-1/08-diagramas.md)).
 
@@ -53,6 +53,6 @@ Lo construye y lo mantiene el POD de Compliance, adentro de Core, con gente prop
 | Qué | Por qué |
 |---|---|
 | Fricción en las salidas | Retiros, pagos y swaps pasan por chequeos antes de `aprobado` y algunos van a revisión. Lo aceptamos porque esa plata no vuelve |
-| Disponibilidad inmediata de lo que entra | Un depósito con alerta queda retenido hasta que Compliance lo revise |
+| Disponibilidad inmediata de lo que entra | Un depósito con alerta queda retenido hasta que el área de Compliance lo revise |
 | Un componente más, en el camino de las salidas | Suma operación y mantenimiento, y si se cae frena retiros, pagos y swaps. Lo aceptamos por el peso legal y regulatorio de AML |
 | Comprar el motor | Construirlo es más trabajo, pero es regulatorio de fondo y no queremos depender de un tercero para las reglas |

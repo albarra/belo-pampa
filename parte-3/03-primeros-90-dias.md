@@ -1,6 +1,6 @@
 # Primeros 90 días
 
-Siglas: CTO (director de tecnología), VP (vicepresidente de Ingeniería), CEO (director ejecutivo), CFO (director financiero), EM (Engineering Manager, gerente de ingeniería), POD (célula de trabajo adentro de un Squad), MPC (computación multiparte), ARS (pesos argentinos), AML (prevención de lavado de activos).
+Siglas: CTO (director de tecnología), VP (vicepresidente de Ingeniería), CEO (director ejecutivo), CFO (director financiero), EM (Engineering Manager, gerente de ingeniería), Squad (equipo por dominio), POD (célula de trabajo adentro de un Squad), MPC (computación multiparte), ARS (pesos argentinos), AML (prevención de lavado de activos), Q (trimestre).
 
 Entramos como CTO nuevos con el VP adentro por 2 meses más, así que armamos tres tramos de 30 días que calzan con su salida. La contención técnica arranca el primer día; la organización cambia recién con datos.
 
@@ -18,7 +18,7 @@ flowchart LR
 
 | Frente | Qué hacemos |
 |---|---|
-| Gente | Uno a uno con las 30 personas, aunque sean de 15 o 20 minutos: todavía es un equipo manejable y después la agenda no da. Uno a uno con el VP, los cuatro líderes, el CEO, el CFO y producto. En Backend buscamos entender por qué se van, por la rotación del 25%. Evaluamos al equipo. Transición con el VP: qué sabe solo él, sus accesos y quién lo reemplaza como administrador de la base antes de que se vaya. Arranca la búsqueda de la persona senior de seguridad, para que entre idealmente en este tramo |
+| Gente | Uno a uno con las 30 personas, aunque sean de 15 o 20 minutos: todavía es un equipo manejable y después la agenda no da. Uno a uno con el VP, los cuatro líderes, el CEO, el CFO y producto. En Backend (hoy Core) buscamos entender por qué se van, por la rotación del 25%. Evaluamos al equipo. Transición con el VP: qué sabe solo él, sus accesos y quién lo reemplaza como administrador de la base antes de que se vaya. Arranca la búsqueda de la persona senior de seguridad, para que entre idealmente en este tramo |
 | Técnica | Idempotency key en los reintentos, límites y retiros de alto monto. Canal oficial de incidentes y guardia por capas. Arranca el POD de ledger y, aparte, el worker de conciliación y la investigación del 0,4% en ARS, sin esperar a que se vaya el VP. Números de confirmaciones por chain |
 | Board | Primer reporte: estado técnico, riesgos y la línea de base de las métricas. El 0,4% va como riesgo abierto, porque es plata sin explicar |
 

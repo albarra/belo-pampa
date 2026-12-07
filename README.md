@@ -1,6 +1,6 @@
 # Caso Pampa: propuesta
 
-Siglas: TPS (transacciones por segundo), ARS (pesos argentinos), PSP (proveedor de servicios de pago), AML (prevención de lavado de activos), VP (vicepresidente de Ingeniería), SOC 2 (estándar de auditoría de controles de seguridad), KYC (conocer a tu cliente), MPC (computación multiparte), CFO (director financiero), EM (Engineering Manager, gerente de ingeniería), SEV1 (incidente de severidad máxima), API (interfaz de programación de aplicaciones), BTC (bitcoin), OTC (mesa de operaciones fuera de bolsa), Q (trimestre).
+Siglas: TPS (transacciones por segundo), ARS (pesos argentinos), PSP (proveedor de servicios de pago), AML (prevención de lavado de activos), VP (vicepresidente de Ingeniería), SOC 2 (estándar de auditoría de controles de seguridad), KYC (conocer a tu cliente), MPC (computación multiparte), CFO (director financiero), EM (Engineering Manager, gerente de ingeniería), Squad (equipo por dominio), SEV1 (incidente de severidad máxima), API (interfaz de programación de aplicaciones), BTC (bitcoin), OTC (mesa de operaciones fuera de bolsa), Q (trimestre).
 
 ## Resumen ejecutivo
 
@@ -61,10 +61,10 @@ De seguridad y riesgo:
 - Digital Assets puede ser dueño del firmante sin ser responsable del ledger, aprobador de retiros ni administrador de la base.
 - El CFO aprueba los ajustes de conciliación y el rebalanceo, y tiene un suplente designado que no junta aprobar y ejecutar. Las diferencias que el worker no explica las resuelve alguien de operaciones o finanzas.
 - Con la estructura actual se pueden armar dos administradores de liderazgo para la base del ledger.
-- Fuera de ingeniería hay un área operativa, con Compliance, que aprueba retiros y monitorea AML y fraude.
+- Fuera de ingeniería hay un área de Compliance, que aprueba retiros y monitorea AML y fraude.
 - Fingerprinting, ubicación y biometría se usan dentro de lo que permite la ley de cada país.
 - El enunciado no dice qué regulador pidió los reportes en 24 hs; los tomamos como requisito en Argentina, Brasil y México.
-- En el incidente, alguien ve la alerta en el grupo de chat y le avisa al CTO. Los dos ingenieros con acceso al KMS (servicio de gestión de claves) están disponibles de madrugada, y pausar, mover a la cold y cortar el acceso a la clave se hace en minutos. Compliance y legales hablan con el regulador; soporte, con los usuarios, que también reciben el update cada 2 hs. El board recibe un primer aviso en horas, un informe a las 24 hs y updates cada 2 hs.
+- En el incidente, alguien ve la alerta en el grupo de chat y le avisa al CTO. Los dos ingenieros con acceso al KMS (servicio de gestión de claves) están disponibles de madrugada, y pausar, mover a la cold y cortar el acceso a la clave se hace en minutos. El área de Compliance y legales hablan con el regulador; soporte, con los usuarios, que también reciben el update cada 2 hs. El board recibe un primer aviso en horas, un informe a las 24 hs y updates cada 2 hs.
 
 De la organización:
 

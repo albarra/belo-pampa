@@ -1,8 +1,8 @@
 # Organización de ingeniería
 
-Siglas: CTO (director de tecnología), VP (vicepresidente de Ingeniería), EM (Engineering Manager, gerente de ingeniería), TL (Tech Lead, referente técnico), POD (célula de trabajo adentro de un Squad), SRE (ingeniería de confiabilidad del sitio), CI/CD (integración y entrega continuas), AML (prevención de lavado de activos), KYC (conocer a tu cliente), CFO (director financiero), ARS (pesos argentinos).
+Siglas: CTO (director de tecnología), VP (vicepresidente de Ingeniería), EM (Engineering Manager, gerente de ingeniería), TL (Tech Lead, referente técnico), Squad (equipo por dominio), POD (célula de trabajo adentro de un Squad), SRE (ingeniería de confiabilidad del sitio), CI/CD (integración y entrega continuas), AML (prevención de lavado de activos), KYC (conocer a tu cliente), CFO (director financiero), ARS (pesos argentinos), Q (trimestre).
 
-Lo primero que contratamos es una persona senior de seguridad, no un reemplazo del VP. Cuando el VP se va, los cuatro equipos le reportan al CTO con nombres por dominio, y crecemos hasta alrededor de 50 para sostener el [roadmap](02-roadmap-de-12-meses.md); 60 queda como techo y buffer.
+Lo primero que contratamos es una persona senior de seguridad, no un reemplazo del VP. Cuando el VP se va, los cuatro equipos le reportan al CTO con nombres por dominio, y crecemos hasta alrededor de 50 para sostener el [roadmap](02-roadmap-de-12-meses.md); 60 queda como techo, y la diferencia como buffer.
 
 ## Qué elegimos
 
@@ -50,7 +50,7 @@ Los PODs son células adentro de Core y se pueden armar en paralelo dentro de un
 | POD | Qué hace |
 |---|---|
 | Ledger | Es el primero, con un responsable |
-| Compliance | AML y KYC. Construye; el monitoreo lo hace un área que no es tecnología |
+| POD de Compliance | AML y KYC. Construye; el monitoreo lo hace un área que no es tecnología |
 | Fraude | Una dirección adentro de Core, sin gente nueva por ahora |
 | Conciliación | El worker corre aparte del ledger. Si algún día es POD, su responsable no es el del ledger: quien asienta no concilia |
 
